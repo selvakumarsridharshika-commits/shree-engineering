@@ -1,0 +1,574 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SHREE ENGINEERING | Coimbatore</title>
+
+<meta name="description" content="Shree Engineering, Coimbatore. Ferrous, non-ferrous and steel manufacturing solutions. Established in 2002.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #1c293a;
+    background: #f5f7fa;
+    line-height: 1.7;
+}
+
+header {
+    background: #101c30;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo-mark {
+    border: 2px solid #c9a45c;
+    color: #c9a45c;
+    padding: 5px 9px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo-name {
+    font-size: 19px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d6ad62;
+}
+
+.hero {
+    min-height: 550px;
+    padding: 110px 9%;
+    background: linear-gradient(115deg, #101c30, #344c69);
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-tag {
+    color: #d6ad62;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 68px);
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+.hero p {
+    color: #d9e1eb;
+    font-size: 17px;
+    max-width: 650px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 28px;
+    background: #c9a45c;
+    color: #101c30;
+    padding: 13px 27px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    color: #14243a;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #657185;
+}
+
+.about {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    color: #536176;
+    font-size: 16px;
+}
+
+.stats {
+    background: #e9eef4;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.stat h2 {
+    font-size: 35px;
+    color: #b28b43;
+}
+
+.stat p {
+    color: #536176;
+}
+
+.services {
+    background: #edf1f6;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 23px;
+}
+
+.card {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 7px;
+    border-bottom: 4px solid #c9a45c;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #172c46;
+}
+
+.card p {
+    color: #657185;
+    font-size: 14px;
+}
+
+.products {
+    text-align: center;
+}
+
+.product-placeholder {
+    background: #e9eef4;
+    border: 1px dashed #9aa8b9;
+    padding: 40px 20px;
+    border-radius: 8px;
+    color: #536176;
+}
+
+.clients {
+    background: #17243a;
+    color: white;
+    text-align: center;
+}
+
+.clients h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.clients p {
+    color: #d2dbe7;
+}
+
+.quality {
+    background: #dfe7ef;
+    text-align: center;
+}
+
+.quality h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.contact {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.contact-box {
+    background: white;
+    padding: 25px;
+    border-radius: 7px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    overflow-wrap: anywhere;
+}
+
+.contact-box h3 {
+    margin-bottom: 12px;
+    color: #172c46;
+}
+
+.contact-box a {
+    color: #24578b;
+    text-decoration: none;
+}
+
+.map {
+    margin-top: 45px;
+}
+
+.map iframe {
+    width: 100%;
+    height: 400px;
+    border: 0;
+    border-radius: 9px;
+}
+
+.directions {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.directions a {
+    background: #17243a;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+footer {
+    background: #101c30;
+    color: #d2dbe7;
+    padding: 30px 8%;
+    text-align: center;
+}
+
+footer strong {
+    color: #c9a45c;
+}
+
+@media(max-width: 650px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero {
+        padding: 75px 8%;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="logo">
+        <div class="logo-mark">SE</div>
+        <div class="logo-name">SHREE ENGINEERING</div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#products">Products</a>
+        <a href="#clients">Clients</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="hero-tag">ESTABLISHED IN 2002</div>
+
+        <h1>Engineering Excellence.<br>Built on Trust.</h1>
+
+        <p>
+            SHREE ENGINEERING is a manufacturing company
+            based in Coimbatore, Tamil Nadu, specialising
+            in manufacturing solutions involving ferrous,
+            non-ferrous and steel materials.
+        </p>
+
+        <a href="#contact" class="button">GET IN TOUCH</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <div class="section-heading">
+        <h2>About Our Company</h2>
+        <p>Experience, commitment and manufacturing excellence</p>
+    </div>
+
+    <div class="about">
+        <p>
+            Established in 2002, SHREE ENGINEERING is based
+            in Coimbatore, Tamil Nadu. We are engaged in
+            manufacturing engineering components using
+            ferrous, non-ferrous and steel materials.
+
+            Our manufacturing activities include industrial
+            castings, metal components and machined
+            engineering components. We aim to deliver
+            dependable manufacturing solutions and build
+            long-term relationships with our customers.
+        </p>
+    </div>
+</section>
+
+<!-- COMPANY DETAILS -->
+
+<div class="stats">
+    <div class="stat">
+        <h2>2002</h2>
+        <p>Year Established</p>
+    </div>
+
+    <div class="stat">
+        <h2>25</h2>
+        <p>Years of Experience in 2027</p>
+    </div>
+
+    <div class="stat">
+        <h2>Quality</h2>
+        <p>Our Commitment</p>
+    </div>
+</div>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+    <div class="section-heading">
+        <h2>Our Manufacturing Capabilities</h2>
+        <p>Engineering solutions for industrial requirements</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Ferrous Materials</h3>
+            <p>
+                Manufacturing components using
+                ferrous materials.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Non-Ferrous Materials</h3>
+            <p>
+                Manufacturing components using
+                non-ferrous materials.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Steel Components</h3>
+            <p>
+                Steel-based engineering
+                manufacturing solutions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Industrial Castings</h3>
+            <p>
+                Manufacturing industrial
+                casting components.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Machined Components</h3>
+            <p>
+                Machining and manufacturing
+                engineering components.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Metal Components</h3>
+            <p>
+                Manufacturing metal components
+                for industrial requirements.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+    <div class="section-heading">
+        <h2>Our Products</h2>
+        <p>Manufacturing products and components</p>
+    </div>
+
+    <div class="product-placeholder">
+        <h3>Product Gallery</h3>
+        <p>
+            Our actual product photographs will be added here.
+        </p>
+        <p>Product images coming soon.</p>
+    </div>
+</section>
+
+<!-- CLIENTS -->
+
+<section class="clients" id="clients">
+    <h2>Our Clients & Business Relationships</h2>
+    <p>
+        We value our customers and focus on building
+        long-term business relationships through
+        dependable manufacturing services.
+    </p>
+</section>
+
+<!-- QUALITY -->
+
+<section class="quality">
+    <h2>Quality Is Our Priority</h2>
+    <p>
+        Building business relationships through
+        manufacturing, quality and reliability since 2002.
+    </p>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+    <div class="section-heading">
+        <h2>Contact Us</h2>
+        <p>Connect with SHREE ENGINEERING</p>
+    </div>
+
+    <div class="contact">
+
+        <div class="contact-box">
+            <h3>Company Address</h3>
+            <p>
+                SF No. 233/1B,<br>
+                Site No. 23,<br>
+                SM Nagar, NGGO Colony,<br>
+                Coimbatore - 22,<br>
+                Tamil Nadu, India.
+            </p>
+        </div>
+
+        <div class="contact-box">
+            <h3>Phone Number</h3>
+            <p>
+                <a href="tel:+919894603538">
+                    +91 9894603538
+                </a>
+            </p>
+        </div>
+
+        <div class="contact-box">
+            <h3>Email Address</h3>
+            <p>
+                <a href="mailto:shreeengineering@yahoo.com">
+                    shreeengineering@yahoo.com
+                </a>
+            </p>
+        </div>
+
+        <div class="contact-box">
+            <h3>WhatsApp Enquiry</h3>
+            <p>
+                <a href="https://wa.me/919894603538" target="_blank">
+                    Chat with us on WhatsApp
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+    <!-- GOOGLE MAP -->
+
+    <div class="map">
+        <div class="section-heading">
+            <h2>Find Our Location</h2>
+            <p>
+                SF No. 233/1B, Site No. 23,
+                SM Nagar, NGGO Colony,
+                Coimbatore - 22, Tamil Nadu, India.
+            </p>
+        </div>
+
+        <iframe
+            src="https://maps.google.com/maps?q=SF%20No.%20233%2F1B%2C%20Site%20No.%2023%2C%20SM%20Nagar%2C%20NGGO%20Colony%2C%20Coimbatore%20Tamil%20Nadu%20India&output=embed"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+
+        <div class="directions">
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=SF%20No.%20233%2F1B%2C%20Site%20No.%2023%2C%20SM%20Nagar%2C%20NGGO%20Colony%2C%20Coimbatore%2C%20Tamil%20Nadu%2C%20India"
+                target="_blank">
+                GET DIRECTIONS
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p><strong>SHREE ENGINEERING</strong></p>
+    <p>Manufacturing Excellence Since 2002</p>
+    <p>Coimbatore, Tamil Nadu, India</p>
+    <p>© 2026 SHREE ENGINEERING. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
